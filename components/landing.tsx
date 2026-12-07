@@ -151,9 +151,9 @@ export default function Landing({ s, registered }: { s: SiteSettings; registered
             <H as="h2" className="rv" html={t.whyH} />
             <p className="lead rv" style={{ maxWidth: 600, marginInline: "auto" }}>{t.whyP}</p>
             <div className="stats rv">
-              <div className="stat"><b>5,000</b><span>{t.st1}</span></div>
+              <div className="stat"><b>10,000</b><span>{t.st1}</span></div>
               <i className="sep" aria-hidden="true" />
-              <div className="stat"><b>60,000</b><span>{t.st2}</span></div>
+              <div className="stat"><b>150,000</b><span>{t.st2}</span></div>
               <i className="sep" aria-hidden="true" />
               <div className="stat"><b>30</b><span>{t.st3}</span></div>
             </div>

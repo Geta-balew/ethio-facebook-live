@@ -56,7 +56,7 @@ const en: SiteText = {
   mDate: "Dates", mTime: "Time", mStarts: "Starts in", startsFmt: "{d}d {h}h {m}m", liveNow: "Live now", ended: "Ended",
   whyH: "Your page must be 30 days old. <em>Don't waste them.</em>",
   whyP: "A page has to be at least 30 days old before it can apply. The challenge: use those same 30 days to hit the numbers, so you're ready the day it qualifies. (Commonly cited targets — Meta doesn't publish fixed numbers; check your Professional Dashboard → Monetization.)",
-  st1: "Followers", st2: "Minutes viewed · last 60 days", or: "+", st3: "Days · minimum page age",
+  st1: "Followers", st2: "Hours watched", or: "+", st3: "Days · minimum page age",
   joinH: "Three steps. <em>Two minutes.</em>",
   steps: [
     ["Register", "Enter your name, email and phone — or continue with Google.", "Register"],
@@ -69,7 +69,7 @@ const en: SiteText = {
   who: [
     "Opened a Facebook page but can't get views or followers",
     "Want to build an income-earning page from zero — with just a phone",
-    "Want to reach 5,000 followers and 60,000 minutes faster",
+    "Want to reach 10,000 followers and 150,000 watch hours faster",
     "Want to post without copyright problems or losing monetization",
     "Want to know how to get paid from Facebook in Ethiopia or abroad",
   ],
@@ -126,7 +126,7 @@ const am: SiteText = {
   mDate: "ቀናት", mTime: "ሰዓት", mStarts: "ለመጀመር", startsFmt: "{d} ቀን {h} ሰዓት", liveNow: "አሁን Live", ended: "ተጠናቋል",
   whyH: "ፔጁ 30 ቀን መሙላት አለበት። <em>ቀኖቹን አያባክኗቸው።</em>",
   whyP: "ፔጅ ለማመልከት ቢያንስ 30 ቀን መቆየት አለበት። ቻሌንጁ፦ በእነዚያው 30 ቀናት ቁጥሮቹን መሙላት — ፔጁ ብቁ በሆነበት ቀን ዝግጁ እንዲሆኑ። (ብዙ ጊዜ የሚጠቀሱ ኢላማዎች ናቸው፤ Meta ቋሚ ቁጥር አያወጣም — Professional Dashboard → Monetization ላይ ይመልከቱ።)",
-  st1: "Followers", st2: "የእይታ ደቂቃ · ባለፉት 60 ቀናት", or: "+", st3: "ቀን · ዝቅተኛው የፔጅ ዕድሜ",
+  st1: "Followers", st2: "የእይታ ሰዓት", or: "+", st3: "ቀን · ዝቅተኛው የፔጅ ዕድሜ",
   joinH: "3 ደረጃዎች። <em>2 ደቂቃ።</em>",
   steps: [
     ["ይመዝገቡ", "ስም፣ ኢሜይል እና ስልክ ያስገቡ — ወይም በ Google ይቀጥሉ።", "ይመዝገቡ"],
@@ -139,7 +139,7 @@ const am: SiteText = {
   who: [
     "ፌስቡክ ፔጅ ከፍተው Views እና Followers ማግኘት ያቃተዎት ከሆነ",
     "በስልክ ብቻ ከዜሮ ጀምረው ገቢ የሚያስገኝ ፔጅ መገንባት ከፈለጉ",
-    "5,000 Followers እና 60,000 ደቂቃ በፍጥነት ማሟላት ከፈለጉ",
+    "10,000 Followers እና 150,000 የእይታ ሰዓት በፍጥነት ማሟላት ከፈለጉ",
     "ያለ Copyright ችግር እና ሞኒታይዜሽን ሳይቋረጥ መስራት ከፈለጉ",
     "ከኢትዮጵያም ሆነ ከውጭ የፌስቡክ ክፍያ እንዴት እንደሚቀበሉ ማወቅ ከፈለጉ",
   ],
