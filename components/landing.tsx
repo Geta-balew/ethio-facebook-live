@@ -104,7 +104,7 @@ export default function Landing({ s, registered }: { s: SiteSettings; registered
               </div>
               <div className={`player${st === "live" ? "" : " idle"}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/live-thumb.jpg" alt="Ethio Computer School — Facebook Monetization live" width={1280} height={720} fetchPriority="high" />
+                <img src="/thumb-challenge.jpg" alt="ፌስቡክን በ1 ወር ሞኒታይዝ የማድረግ Challenge — Free 3-day live, ታህሳስ 9–11 (Dec 18–20)" width={1280} height={720} fetchPriority="high" />
                 <div className="p-top"><span className={`p-badge${st === "live" ? " live" : ""}`}>{badge}</span><span className="p-day">{t.dayL} {cur + 1} / {days.length}</span></div>
                 <div className="p-center">{center}</div>
                 <div className="p-bar">

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "Facebook Monetization Live — Free 3-day event · Dec 18–20",
     description: "Monetize your Facebook page in 30 days. Join 3 nights live online — register free.",
-    images: [{ url: "/live-thumb.jpg", width: 1280, height: 720 }],
+    images: [{ url: "/thumb-challenge.jpg", width: 1280, height: 720 }],
   },
 };
 
