@@ -99,7 +99,7 @@ const en: SiteText = {
   rFormSub: "Fill in your details, or continue with Google, and you're in.", rEmailLbl: "Email", rOr: "or", rBadEmail: "Please enter a valid email address.",
   rClosed: "Registration is closed.", rError: "Something went wrong. Please try again.",
   rDone: "You're in! 🎉", rDoneSub: "Your seat is reserved. The live streams on our Facebook page, Ethio Computer School — do these now so you don't miss Day 1:",
-  rSeat: "Seat", rTg: "Join the Telegram group", rSubYt: "Follow the page & turn on 🔔", rCal: "Add to Google Calendar",
+  rSeat: "Seat", rTg: "Join the Telegram channel", rSubYt: "Follow the page & turn on 🔔", rCal: "Add to Google Calendar",
   rSignOut: "Sign out", rBack: "← Back to the event",
 };
 
@@ -169,7 +169,7 @@ const am: SiteText = {
   rFormSub: "መረጃዎን ይሙሉ ወይም በ Google ይቀጥሉ — ተመዝግበዋል።", rEmailLbl: "ኢሜይል", rOr: "ወይም", rBadEmail: "እባክዎ ትክክለኛ ኢሜይል ያስገቡ።",
   rClosed: "ምዝገባው ተዘግቷል።", rError: "ችግር ተፈጥሯል። እባክዎ እንደገና ይሞክሩ።",
   rDone: "ተመዝግበዋል! 🎉", rDoneSub: "ቦታዎ ተይዟል። Live ስልጠናው የሚተላለፈው በ Facebook ፔጃችን Ethio Computer School ላይ ነው — ቀን 1 እንዳያመልጥዎ አሁኑኑ እነዚህን ያድርጉ፦",
-  rSeat: "ቦታ ቁጥር", rTg: "የ Telegram ግሩፑን ይቀላቀሉ", rSubYt: "ፔጁን Follow ያድርጉ እና 🔔 ያብሩ", rCal: "Google Calendar ላይ ያስቀምጡ",
+  rSeat: "ቦታ ቁጥር", rTg: "የ Telegram ቻናሉን ይቀላቀሉ", rSubYt: "ፔጁን Follow ያድርጉ እና 🔔 ያብሩ", rCal: "Google Calendar ላይ ያስቀምጡ",
   rSignOut: "ውጣ", rBack: "← ወደ ኢቨንቱ ገጽ",
 };
 
@@ -182,7 +182,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
     { start: "2026-12-19T20:00:00+03:00", end: "2026-12-19T22:30:00+03:00" },
     { start: "2026-12-20T20:00:00+03:00", end: "2026-12-20T22:30:00+03:00" },
   ],
-  telegramLink: "https://t.me/ethiocomputerschool",
+  telegramLink: "https://t.me/ethiocs",
   subLink: "https://www.facebook.com/EthioComputerSchool",
   ytSubs: "",
   hostName: "Getabalew Tadiwos",

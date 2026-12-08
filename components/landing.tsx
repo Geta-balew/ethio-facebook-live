@@ -245,7 +245,7 @@ export default function Landing({ s, registered }: { s: SiteSettings; registered
         <footer className="sec">
           <Logo />
           <div className="soc">
-            <a href="https://t.me/ethiocss" target="_blank" rel="noopener" aria-label="Telegram"><TgIcon /></a>
+            <a href="https://t.me/ethiocs" target="_blank" rel="noopener" aria-label="Telegram"><TgIcon /></a>
             <a href="https://tiktok.com/@ethio_computer_school" target="_blank" rel="noopener" aria-label="TikTok"><TtIcon /></a>
             <a href="https://instagram.com/ethio_computer" target="_blank" rel="noopener" aria-label="Instagram"><IgIcon /></a>
           </div>
